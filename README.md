@@ -60,9 +60,7 @@ Project documentation.
 
 ---
 
-## 📬 Author
-
-**Sahil Dhamal**
+## 📬 Contact
 
 Feel free to connect if you have feedback or questions!
 
